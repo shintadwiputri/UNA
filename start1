@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UNA</title>
+  <style>
+    body { font-family: sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; line-height: 1.6; }
+    h1 { color: #1f5f8b; }
+  </style>
+</head>
+<body>
+  <h1>Ume Nusa Asaku</h1>
+  <p>Coming 2027.</p>
+
+  <h2>About</h2>
+  <p>From the islands of Maluku.</p>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:info@unaorigin.com">info@unaorigin.com</a></p>
+</body>
+</html>
